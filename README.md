@@ -9,14 +9,14 @@ Static declarations do not establish runtime behavior, security or performance.
 pinned export and exported-copy verification have run with Python 3.12.13,
 Pydantic 2.14.1 and markdown-it-py 4.2.0. See the bounded
 [local validation record](docs/local-validation.md) for results and open failures.
-Human-adjudicated comparison is unmeasured; **Action not yet run**. No provider
-call, public release, upload or deployment has occurred.
+On 2026-11-28 the unittest suite passed (226 tests). Human-adjudicated comparison
+is unmeasured; **Action not yet run**. Source is public on GitHub; no provider call,
+package release, upload or deployment has occurred.
 
 ## Start with the owned demo
 
-After separately authorized runtime setup, use Python 3.12+ and a trusted installed
-tool outside the audited target. Resolve/review dependencies and generate
-`uv.lock` before activation; see the [operator quickstart](docs/quickstart.md).
+Use Python 3.12+ and a trusted installed tool outside the audited target. Dependencies
+are locked in `uv.lock`; see the [operator quickstart](docs/quickstart.md).
 These commands reproduce the local journey; use the validation record for actual evidence:
 
 ```console
